@@ -133,6 +133,9 @@ section.blk{padding:90px 0 0}
 .soon .plus{width:50px;height:50px;border-radius:14px;border:1px dashed var(--line);display:flex;align-items:center;justify-content:center;flex:none}
 .soon div+b{margin-right:4px}
 .soon .plus svg{width:24px;height:24px;stroke:var(--gold);fill:none;stroke-width:1.6}
+.soon.half{grid-column:auto;flex-direction:column;text-align:center;min-height:220px}
+.badge.dev:before{background:#7fa6e8;box-shadow:0 0 8px #7fa6e8;animation:devblink 1.6s ease-in-out infinite}
+@keyframes devblink{50%{opacity:.25}}
 .soon b{font-size:20px}
 .soon span{color:var(--muted);font-size:14px}
 
@@ -271,7 +274,22 @@ footer a:hover{color:var(--gold)}
         </div>
       </a>
 
-      <div class="card soon" aria-hidden="true">
+      <a class="card std tall" href="https://quote.sparklekorea.com/">
+        <div class="shot">
+          <span class="badge dev" data-t="dev">제작 중</span>
+          <img src="shots/quote_main.webp" alt="" loading="lazy">
+        </div>
+        <div class="body">
+          <div class="title"><img src="quote.png" alt=""><b class="gt" data-t="quo">스파클 견적서</b></div>
+          <div class="mono">quote.sparklekorea.com</div>
+          <p data-t="quoD">견적서·거래명세서를 휴대폰으로 1분. 거래처에게 앱으로 바로 보내고, 입금까지 한눈에.</p>
+          <div class="meta" data-t="quoM">Android · Windows PC (준비 중)</div>
+          <div class="tags"><span data-t="quoT1">부가세 자동 계산</span><span data-t="quoT2">앱으로 주고받기</span></div>
+          <span class="go"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 11l6-6M6 5h5v5"/></svg></span>
+        </div>
+      </a>
+
+      <div class="card soon half" aria-hidden="true">
         <div class="plus"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></div>
         <b class="gt" data-t="next">다음 작품</b><span data-t="nextD">준비하고 있어요.</span>
       </div>
@@ -405,6 +423,7 @@ var EN = {
   mac: 'Sparkle Macro', macD: 'A Windows auto-clicker that finds images on screen and clicks them for you.', macT1: 'Find & click images', macT2: 'Scheduled runs',
   dmx: 'Sparkle DMX', dmxD: 'DMX lighting control on your PC — scenes, color mapping and auto music shows, no internet needed.', dmxT1: 'Auto music shows', dmxT2: 'Works offline',
   next: 'Next up', nextD: 'Coming soon.',
+  quo: 'Sparkle Quote', quoD: 'Quotes and statements in a minute on your phone. Send them to clients in the app and track payments at a glance.', quoM: 'Android · Windows PC (in progress)', quoT1: 'Auto VAT', quoT2: 'Send in app', dev: 'In progress',
   sH: 'At a glance', s1: 'Live products', s1s: 'Calendar · Macro · DMX', s2: 'Supported devices', s3: 'Calendar languages', s3s: 'Korean, English, Japanese, Chinese and more', s4: 'Latest Calendar version', s4s: 'Nov 2026 · PC auto-update',
   nH: 'News', n1: 'Sparkle Calendar — chat link previews', n1d: 'Links in chats open with a tap and show a preview card.', n2: 'Weather on the PC calendar', n2d: 'Current temperature, plus weather icons in date cells and the desktop widget.', n3: 'PC auto-update', n3d: 'The PC app downloads new versions and installs them when you quit.', tCal: 'Calendar',
   cH: 'Contact', cD: 'Something not working, a feature you want, or a partnership idea — just send it over.',
@@ -424,6 +443,7 @@ var JA = {
   mac: 'Sparkle Macro', macD: '画面上の画像を見つけて代わりにクリックしてくれる Windows 用自動クリックツール。', macT1: '画像を探してクリック', macT2: '予約実行',
   dmx: 'Sparkle DMX', dmxD: 'PC で操作する DMX 照明コントロール。シーン、カラーマッピング、音楽ショーの自動設定まで、ネット不要。', dmxT1: '音楽ショー自動', dmxT2: 'オフラインで動作',
   next: '次の作品', nextD: '準備中です。',
+  quo: 'Sparkle Quote', quoD: '見積書・取引明細書をスマホで1分。取引先にアプリでそのまま送り、入金までひと目で。', quoM: 'Android · Windows PC（準備中）', quoT1: '付加税を自動計算', quoT2: 'アプリでやり取り', dev: '制作中',
   sH: 'ひと目でわかる', s1: '運営中の製品', s1s: 'Calendar · Macro · DMX', s2: '対応デバイス', s3: 'Calendar の対応言語', s3s: '韓国語・英語・日本語・中国語ほか', s4: 'Calendar 最新バージョン', s4s: '2026年11月 · PC 自動アップデート',
   nH: 'ニュース', n1: 'Sparkle Calendar — チャットのリンクプレビュー', n1d: 'チャット内のリンクはタップですぐ開き、プレビューカードが表示されます。', n2: 'PC カレンダーに天気が登場', n2d: '現在の気温に加え、日付欄とデスクトップウィジェットに天気アイコンが表示されます。', n3: 'PC アプリの自動アップデート', n3d: '新しいバージョンを自動でダウンロードし、終了時にインストールします。', tCal: 'Calendar',
   cH: 'お問い合わせ', cD: '使いにくい点、欲しい機能、提携のご提案など、お気軽にお送りください。',
@@ -443,6 +463,7 @@ var ZH = {
   mac: 'Sparkle Macro', macD: '在屏幕上找到图片并替你点击的 Windows 自动点击工具。', macT1: '识图点击', macT2: '定时运行',
   dmx: 'Sparkle DMX', dmxD: '在 PC 上控制 DMX 灯光。场景、颜色映射、音乐灯光秀自动设置，无需联网。', dmxT1: '音乐灯光秀自动', dmxT2: '离线可用',
   next: '下一款作品', nextD: '正在准备中。',
+  quo: 'Sparkle Quote', quoD: '用手机一分钟做好报价单和交易明细。直接在应用里发给客户，收款情况一目了然。', quoM: 'Android · Windows PC（准备中）', quoT1: '自动计算增值税', quoT2: '应用内收发', dev: '制作中',
   sH: '一览', s1: '运营中的产品', s1s: 'Calendar · Macro · DMX', s2: '支持的设备', s3: 'Calendar 支持语言', s3s: '韩语、英语、日语、中文等', s4: 'Calendar 最新版本', s4s: '2026年11月 · PC 自动更新',
   nH: '最新动态', n1: 'Sparkle Calendar — 聊天链接预览', n1d: '聊天中的链接一点即开，并显示预览卡片。', n2: 'PC 日历加入天气', n2d: '显示当前气温，日期格和桌面小组件中也有天气图标。', n3: 'PC 程序自动更新', n3d: '自动下载新版本，并在退出时安装。', tCal: 'Calendar',
   cH: '联系', cD: '使用中的不便、想要的功能、合作提议，都欢迎随时发来。',
@@ -462,6 +483,7 @@ var ES = {
   mac: 'Sparkle Macro', macD: 'Un auto-clicker para Windows que encuentra imágenes en la pantalla y hace clic por ti.', macT1: 'Busca y hace clic en imágenes', macT2: 'Ejecución programada',
   dmx: 'Sparkle DMX', dmxD: 'Control de iluminación DMX desde tu PC: escenas, mapeo de color y shows musicales automáticos, sin internet.', dmxT1: 'Shows musicales automáticos', dmxT2: 'Funciona sin conexión',
   next: 'Lo próximo', nextD: 'Muy pronto.',
+  quo: 'Sparkle Quote', quoD: 'Presupuestos y albaranes en un minuto desde el móvil. Envíalos a tus clientes en la app y controla los cobros de un vistazo.', quoM: 'Android · Windows PC (en desarrollo)', quoT1: 'IVA automático', quoT2: 'Envío en la app', dev: 'En desarrollo',
   sH: 'De un vistazo', s1: 'Productos activos', s1s: 'Calendar · Macro · DMX', s2: 'Dispositivos compatibles', s3: 'Idiomas de Calendar', s3s: 'Coreano, inglés, japonés, chino y más', s4: 'Última versión de Calendar', s4s: 'nov 2026 · Actualización automática en PC',
   nH: 'Novedades', n1: 'Sparkle Calendar — vista previa de enlaces en el chat', n1d: 'Los enlaces del chat se abren con un toque y muestran una tarjeta de vista previa.', n2: 'El tiempo llega al calendario de PC', n2d: 'Temperatura actual e iconos del tiempo en los días y en el widget de escritorio.', n3: 'Actualización automática en PC', n3d: 'La app de PC descarga las nuevas versiones y las instala al cerrarla.', tCal: 'Calendar',
   cH: 'Contacto', cD: 'Algo que no funciona, una función que te gustaría o una propuesta de colaboración: escríbeme sin problema.',
@@ -481,6 +503,7 @@ var PT = {
   mac: 'Sparkle Macro', macD: 'Um auto-clicker para Windows que encontra imagens na tela e clica por você.', macT1: 'Encontra e clica em imagens', macT2: 'Execução agendada',
   dmx: 'Sparkle DMX', dmxD: 'Controle de iluminação DMX no seu PC: cenas, mapeamento de cores e shows musicais automáticos, sem internet.', dmxT1: 'Shows musicais automáticos', dmxT2: 'Funciona offline',
   next: 'Vem aí', nextD: 'Em breve.',
+  quo: 'Sparkle Quote', quoD: 'Orçamentos e notas de serviço em um minuto no celular. Envie aos clientes pelo app e acompanhe os pagamentos.', quoM: 'Android · Windows PC (em desenvolvimento)', quoT1: 'Imposto automático', quoT2: 'Envio pelo app', dev: 'Em desenvolvimento',
   sH: 'Em resumo', s1: 'Produtos no ar', s1s: 'Calendar · Macro · DMX', s2: 'Dispositivos suportados', s3: 'Idiomas do Calendar', s3s: 'Coreano, inglês, japonês, chinês e mais', s4: 'Versão mais recente do Calendar', s4s: 'nov 2026 · Atualização automática no PC',
   nH: 'Novidades', n1: 'Sparkle Calendar — prévia de links no chat', n1d: 'Links no chat abrem com um toque e mostram um cartão de prévia.', n2: 'Clima no calendário do PC', n2d: 'Temperatura atual e ícones de clima nos dias e no widget da área de trabalho.', n3: 'Atualização automática no PC', n3d: 'O app de PC baixa as novas versões e instala quando você fecha.', tCal: 'Calendar',
   cH: 'Contato', cD: 'Algo que não funciona, um recurso que você quer ou uma proposta de parceria: é só mandar.',
@@ -500,6 +523,7 @@ var DE = {
   mac: 'Sparkle Macro', macD: 'Ein Auto-Clicker für Windows, der Bilder auf dem Bildschirm findet und für dich klickt.', macT1: 'Bilder finden & klicken', macT2: 'Geplante Ausführung',
   dmx: 'Sparkle DMX', dmxD: 'DMX-Lichtsteuerung am PC – Szenen, Farb-Mapping und automatische Musikshows, ganz ohne Internet.', dmxT1: 'Automatische Musikshows', dmxT2: 'Funktioniert offline',
   next: 'Als Nächstes', nextD: 'Kommt bald.',
+  quo: 'Sparkle Quote', quoD: 'Angebote und Lieferscheine in einer Minute am Handy. Direkt in der App an Kunden senden und Zahlungen im Blick behalten.', quoM: 'Android · Windows PC (in Arbeit)', quoT1: 'MwSt. automatisch', quoT2: 'In der App senden', dev: 'In Arbeit',
   sH: 'Auf einen Blick', s1: 'Aktive Produkte', s1s: 'Calendar · Macro · DMX', s2: 'Unterstützte Geräte', s3: 'Sprachen in Calendar', s3s: 'Koreanisch, Englisch, Japanisch, Chinesisch und mehr', s4: 'Neueste Calendar-Version', s4s: 'Nov. 2026 · PC-Auto-Update',
   nH: 'Neuigkeiten', n1: 'Sparkle Calendar – Link-Vorschau im Chat', n1d: 'Links im Chat öffnen sich mit einem Tipp und zeigen eine Vorschaukarte.', n2: 'Wetter im PC-Kalender', n2d: 'Aktuelle Temperatur sowie Wetter-Icons in den Tagesfeldern und im Desktop-Widget.', n3: 'Automatische Updates am PC', n3d: 'Die PC-App lädt neue Versionen herunter und installiert sie beim Beenden.', tCal: 'Calendar',
   cH: 'Kontakt', cD: 'Etwas funktioniert nicht, du wünschst dir eine Funktion oder hast eine Partnerschaftsidee – schreib mir einfach.',
